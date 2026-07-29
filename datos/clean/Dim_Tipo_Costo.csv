@@ -1,0 +1,6 @@
+tipo_costo_key,tipo_costo_original,es_desconocido
+0,,True
+1,Energia,False
+2,Manutenção,False
+3,Renda,False
+4,Salários,False

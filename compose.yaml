@@ -1,0 +1,30 @@
+name: tpi-dw
+
+services:
+  postgres:
+    image: postgres:17.6-alpine
+    container_name: tpi_dw_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Definir POSTGRES_DB en .env}
+      POSTGRES_USER: ${POSTGRES_USER:?Definir POSTGRES_USER en .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Definir POSTGRES_PASSWORD en .env}
+    ports:
+      - "${POSTGRES_PORT:-55432}:5432"
+    volumes:
+      - tpi_dw_postgres_data:/var/lib/postgresql/data
+      - ./datos/clean:/data/clean:ro
+      - ./sql:/opt/tpi/sql:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+    restart: unless-stopped
+    stop_grace_period: 30s
+
+volumes:
+  tpi_dw_postgres_data:
+    name: tpi_dw_postgres_data

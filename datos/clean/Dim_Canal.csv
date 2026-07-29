@@ -1,0 +1,9 @@
+canal_key,nombre_canal,tipo_canal,es_desconocido
+0,Desconocido,Desconocido,True
+1,Email Marketing,Marketing,False
+2,Google Ads,Marketing,False
+3,Influenciadores,Marketing,False
+4,Redes Sociais,Marketing,False
+5,TV,Marketing,False
+6,Física,Venta,False
+7,Online,Venta,False

@@ -1,0 +1,18 @@
+# Archivos propios de macOS
+.DS_Store
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Cachés y archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Configuración local de editores
+.idea/
+.vscode/
+
+# Credenciales locales de PostgreSQL
+.env
+.env.local

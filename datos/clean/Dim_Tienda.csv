@@ -1,0 +1,7 @@
+tienda_key,loja_id_original,nombre,region,ciudad,tipo,es_desconocida
+0,,Desconocido,Desconocido,Desconocido,Desconocido,True
+1,1,Loja Borges S.A.,Centro,Leiria,Online,False
+2,2,Loja Ramos Lda.,Algarve,Lagoa,Física,False
+3,3,Loja Araújo S/A,Alentejo,Ferreira do Alentejo,Física,False
+4,4,Loja Maia Loureiro S.A.,Centro,Castelo Branco,Física,False
+5,5,Loja Araújo Pinto Lda.,Centro,Castelo de Paiva,Online,False
